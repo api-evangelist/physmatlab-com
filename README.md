@@ -64,5 +64,136 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-PhysMat Lab — WishEngine & AI Dev Guardrails is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://physmatlab.com/
+PhysMat Lab provides advanced 4D analytic subsurface scattering tools, silicon EDA solutions, and conservation‑verified multimodal Physical AI sensor datasets. Their platform offers high‑performance rendering engines, benchmarked performance metrics, and a suite of tools for developers to integrate cutting‑edge physical AI capabilities into applications. The company emphasizes open data, sustainability, and robust engineering for high‑fidelity simulations.
+
+**Areas:** 4D Optics · Silicon EDA · Physical AI · Rendering Tools · Benchmarking
+
+## PhysMat Lab — WishEngine & AI Dev Guardrails on APIs.io
+
+Everything profiled for PhysMat Lab — WishEngine & AI Dev Guardrails is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/physmatlab-com/](https://apis.io/providers/physmatlab-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [PhysMat Lab — WishEngine & AI Dev Guardrails API](https://apis.io/apis/physmatlab-com/physmatlab-com-api/) — PhysMat Lab — WishEngine & AI Dev Guardrails API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-30); not the…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (3)
+
+The data models the API reads and writes.
+
+- [GetQedV1ShieldPreviewResponse](https://apis.io/schemas/physmatlab-com/physmatlab-com-get-qed-v1-shield-preview-response/)
+- [PostV1EnterpriseInquiryRequest](https://apis.io/schemas/physmatlab-com/physmatlab-com-post-v1-enterprise-inquiry-request/)
+- [PostV1EnterpriseInquiryRequest2](https://apis.io/schemas/physmatlab-com/physmatlab-com-post-v1-enterprise-inquiry-request2/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Physmatlab Com Context](https://apis.io/jsonld/physmatlab-com/physmatlab-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [PhysMat Lab — WishEngine & AI Dev Guardrails API Rules](https://apis.io/rules/physmatlab-com/physmatlab-com-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [PhysMat Lab — WishEngine & AI Dev Guardrails Domain Security](https://apis.io/security/physmatlab-com/physmatlab-com-domain-security/)
+- [PhysMat Lab — WishEngine & AI Dev Guardrails Trust Center](https://apis.io/security/physmatlab-com/physmatlab-com-trust-center/)
+- [PhysMat Lab — WishEngine & AI Dev Guardrails Vulnerability Disclosure](https://apis.io/security/physmatlab-com/physmatlab-com-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [PhysMat Lab — WishEngine & AI Dev Guardrails Plans Pricing](https://apis.io/plans/physmatlab-com/physmatlab-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://physmatlab.com/)
+- [Getting started](https://physmatlab.com/quickstart.html)
+- [API reference](https://physmatlab.com/docs.html)
+- [Pricing](https://physmatlab.com/pricing.html)
+- [Security](https://physmatlab.com/trust.html)
+- [Compliance](https://physmatlab.com/trust)
+- [Terms of service](https://physmatlab.com/terms.html)
+- [Privacy policy](https://physmatlab.com/privacy.html)
+- [GitHub](https://github.com/physmat-lab)
+
+## API Evangelist rating
+
+**Kin Score 53.0** — developing · rubric 0.46.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 53.3 |
+| Contract governance | 79.1 |
+| Operational transparency | 28.6 |
+| Developer ergonomics | 18.6 |
+| Access clarity | 61.3 |
+
+**Agent readiness 20.8** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | near-conformant (partial credit) |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+
+**Regulatory alignment 28.9** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/physmatlab-com/](https://apis.io/providers/physmatlab-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for PhysMat Lab — WishEngine & AI Dev Guardrails: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/physmatlab-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
